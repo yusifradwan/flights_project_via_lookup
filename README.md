@@ -128,3 +128,7 @@ python main.py
 - [ ] Staging layer
 - [ ] Unit tests
 - [ ] Scheduled runs
+
+## 🌟 About Me
+
+Hi, I'm **Yousef Radwan**, an aspiring Data Engineer and AI graduate, passionate about building data pipelines and working with data.
