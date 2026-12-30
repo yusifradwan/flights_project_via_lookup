@@ -1,0 +1,11 @@
+{
+  "airlines_path": "data/airlines.csv",
+  "airports_path": "data/airports.csv",
+  "chunk_size": 100000,
+  "late_minutes": 15,
+  "max_reject_rate": 0.05,
+  "expected_columns": {
+    "airlines": ["IATA_CODE", "AIRLINE"],
+    "airports": ["IATA_CODE", "AIRPORT", "CITY", "STATE"]
+  }
+}
